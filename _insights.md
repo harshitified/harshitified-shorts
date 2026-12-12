@@ -1,235 +1,300 @@
-# _insights.md: weekly research (read before every Short)
+# _insights.md: growth research (read before every Short)
 
 ## Date and window
-- Written 2026-12-06 (Sunday) by the weekly research run. Benchmark window: English story Shorts published
-  2026-10-22 to 2026-12-06 (45 days), found with YouTube search (order viewCount, 8 queries, 337 candidates).
-  Public stats are from the Data API at ~13:00 UTC on 12-06.
-- Our analytics only reach **2026-11-30** (reporting lag), so this week's Shorts are judged on public counts.
-- The benchmark is the Shorts with **1M+ views** (133 found, **55 with 5M+**), not our own 1-3k Shorts.
+- Written **2026-12-12 (Sat) ~13:00 UTC** by the Mon/Wed/Fri research run (previous run: 2026-12-06). Benchmark window:
+  English story Shorts published **2026-12-05 to 12-12**, found with 6 YouTube searches (order viewCount, short), ~120
+  candidates with stats, plus the last 15 uploads of 8 channels run through `swipe.py` (110 videos).
+- Our public counts: Data API at ~13:00 UTC 12-12. Our analytics (Get Report) reach ~12-10, so 12-11/12 Shorts are public counts only.
+- **No FORMAT ROTATION Short has published yet** (the 12-12 PM one wasn't up at run time). Every number below about
+  "us" is the old template; the formats are judged from the next run on.
 
-## The benchmark: top 20 (≥60 s, English, quoted as data only, never to reuse)
-"x median" = views ÷ that channel's median over its last 15 uploads (swipe.py). PurpleHat's median (86K) is dragged
-down by recent sub-minute clips, so its multiples are inflated. "–" = channel not sampled.
+## Trends right now (deep-research)
+- **Horror Stories [The Hob]** (Roblox, launched Nov 2026): ~34K concurrent, 92K peak, 42.6M visits, 97% likes. It's
+  anthology co-op horror (explore, search, hide), the same shape as our town stories. Search shows a wave of "[The Hob]"
+  Shorts this week. https://rowatcher.com/games/10774954920/horror-stories-the-hob
+- **"Don't splash" Poolrooms horror** and **night-shift "anomaly" jobs** (Sell Fries!) were the fastest-growing new Roblox
+  genres in Nov: a pool with something in the water, a normal job where night goes wrong. Both fit A and C.
+  https://www.ggrecon.com/articles/fastest-growing-new-roblox-games-november-2026/
+- **Dates to ride:** school Secret Santa / last day before winter break (~Dec 18), **winter solstice = longest night,
+  Mon Dec 21**, Christmas Eve/Day Dec 24-25, New Year countdown. Christmas premises are already live in the niche
+  (Crust's "santa can't come until every kid in town is asleep" 334K; Markot's ornament story).
+- **YouTube policy:** the "inauthentic content" policy (clarified July 2026) demonetises templated storylines and
+  near-identical videos. Since **Oct 2, 2026**, Shorts recommendations give less reach to template swaps and favour
+  original storytelling. https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/ ·
+  https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html
+- **YPP from 1 Feb 2027 (confirmed):** new applicants need 20M Shorts views in 90 days or 8,000 hours. All partners need
+  10M Shorts views in 90 days to earn from Shorts. https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+- The algorithm reportedly favours fresh uploads since late September, so posting twice a day still matters.
+  https://www.searchenginejournal.com/youtube-shorts-algorithm-may-now-favor-fresh-over-evergreen/562661/
 
-| # | Title (data only) | Views | Length | Premise type (from title/description) | x median |
+## The benchmark: top 20 of the window (data only, never to reuse)
+About 55 English story Shorts with 1M+ in 7 days, 11 with 5M+. "x med" = views ÷ that channel's median of its last 15 uploads
+(swipe.py; "prev" = from the 12-12 rotation research; "–" = not sampled). Gneef posts ~4 a day at a 3.6M median, so
+its multiples are small even at 10-20M.
+| # | Title (data only) | Views | Len | Engine → our format | x med |
 |---|---|---|---|---|---|
-| 1 | Never Be Caught Awake At Night 😴 (Gneef) | 35.6M | 2:55 | everyday action (being awake) deadly, horror | 10.4x |
-| 2 | Death World... 🪦 (Noobified) | 31.7M | 2:27 | world premise | – |
-| 3 | The Knocker Copies Your Voice ❄️ (Gneef) | 31.4M | 2:37 | creature horror (mimic) | 9.2x |
-| 4 | Suspicious Lunch Lady 😱 (GreenBroRants) | 28.1M | 2:24 | creepy-funny school | 27.7x |
-| 5 | The Alphabet Is Alive 😱 (GreenBroRants) | 24.9M | 2:23 | strange world fact, creepy-funny | 24.6x |
-| 6 | The Invisible Red String ✂️💔 (PurpleHat) | 23.0M | 2:21 | emotional world rule | (268x) |
-| 7 | In This Town Your Report Card Decides How Big Your House Is (KELNI) | 21.6M | 2:35 | everyday (grades) costly | – |
-| 8 | The White Crayon 🖍️ (SloppyJoe) | 19.5M | 2:21 | object's-eye world, emotional | – |
-| 9 | In My Town Santa Is Evil 😈 (FakerUp's Basement) | 19.3M | 1:55 | seasonal horror | – |
-| 10 | If I Lose, My Town Falls ✊ (PR1MEEBOY) | 17.5M | 2:31 | survival/emotional | – |
-| 11 | In This World, EVERYONE has a voice in their head (Ryex) | 16.7M | 2:25 | world fact, outsider | 10.5x |
-| 12 | You Only Get 10 No's A Year 🙅 (PurpleHat) | 15.4M | 2:24 | everyday (saying no) limited | (179x) |
-| 13 | In This Town, SMART is banned (Ryex) | 15.4M | 2:46 | everyday (grades) banned | 9.7x |
-| 14 | In This Town, HALLOWEEN is dangerous (Ryex) | 15.3M | 2:50 | seasonal horror | 9.6x |
-| 15 | Sun Vs. Moon 🌗 (Gneef, posted 12-04) | 15.0M | 2:39 | world premise | 4.4x |
-| 16 | The Wings 🪽 (butter blox) | 14.4M | 2:59 | world fact, emotional | – |
-| 17 | In This Town, NEVER go outside (Ryex) | 13.4M | 2:42 | everyday (going outside) banned | 8.4x |
-| 18 | 7 Legs 🕷️ (Gneef, posted 12-04) | 12.0M | 2:35 | creature horror | 3.5x |
-| 19 | Goal Turns You Into Your Favorite Player 😎 (PenguRuckus) | 11.9M | 2:49 | wish/power rule | – |
-| 20 | Full Moon 🌕 (Baseplate) | 11.9M | 2:39 | horror (moon) | 4.1x |
+| 1 | Sorry ⚡️ (Gneef) | 20.1M | 2:37 | world rule, emotional | 5.6x |
+| 2 | Old Souls 🪐 (Gneef) | 16.3M | 2:52 | world rule (D-ish) | 4.5x |
+| 3 | Spinning 🌀 (Gneef) | 14.9M | 2:48 | world rule | 4.2x |
+| 4 | Stitched Together 💔 (Gneef) | 12.2M | 2:54 | world rule, emotional | 3.4x |
+| 5 | In This Town, Nobody Ever Gets Sick (Kip) | 7.8M | 2:43 | **D** perfect town | 21x prev |
+| 6 | The Girl In The Tower 🏰 (Gneef) | 7.7M | 2:45 | fairy-tale twist | (1 day old) |
+| 7 | Boys Get the Day, Girls Get the Night… (TeamDeam) | 6.7M | 2:52 | **B** social rule | 84x prev |
+| 8 | Tangled 🎀 (Gneef) | 6.3M | 2:15 | fairy-tale twist | (<1 day) |
+| 9 | You're trapped in your body... (JohnnyBoyRBX) | 6.3M | 1:11 | POV dread | – |
+| 10 | Deer Or Hunter 🦌 (Baseplate) | 5.3M | 2:43 | world sorting (prey/predator) | – |
+| 11 | My Brother left me in the wilderness 💀 (Cozva) | 4.2M | 1:02 | 1st-person drama | 1.9x |
+| 12 | Don't Be A Crayons 🖍️ (Markot) | 3.9M | 2:08 | object society | **123x** |
+| 13 | The Dud 🥹 (PenguRuckus) | 3.9M | 2:55 | world rule, underdog | – |
+| 14 | In This World, Our Town Only Wakes Up For One Day Every 100 Years (Weirdvale) | 3.2M | 2:49 | **D / whole-town condition** | **80x** |
+| 15 | The First Girl You Talk To Is Your Girlfriend… FOREVER (TeamDeam) | 3.1M | 2:54 | **B** | 39x prev |
+| 16 | Red Man 🚦 (UncleRoblox Stories) | 2.8M | 2:53 | creature horror | 19x |
+| 17 | IN THIS TOWN, They Pull The Ladder UP When The Giant Comes! (Mob Rules) | 2.8M | 2:30 | **A** giant spectacle | **67x** |
+| 18 | I Live in the Well, and a Girl Just Wished I Was Dead (KitBen) | 2.8M | 2:22 | **C** | 30x prev |
+| 19 | Copy Cat 😽 (UncleRoblox Stories) | 2.6M | 2:48 | creature horror | 18x |
+| 20 | In This Town, One Drop Of Rain MELTS You! (Mob Rules) | 2.4M | 2:37 | **A** whole-town threat | **58x** |
+Also: goopie "In this town…. No stop, I don't wanna do this anymore" 2.4M (22x, meta/fourth wall); Weirdvale "Every Baby Is
+Born With Gold Hands Or Silver Hands" 2.0M (50x); Markot "Don't Be A Blunt Pencil" 1.75M (55x); Mob Rules "Nobody With
+Wings Comes BACK" 1.5M (37x); Crust "in this town if you make a funny face too long it really gets stuck" 2.2M (6x).
+- **Length:** median of the 11 at 5M+ is **2:48**; 17 of the top 20 run 2:08-2:55.
+- **Engagement (23 hits at 1M+):** median **23.5 likes and 0.09 comments per 1,000 views**.
+- **The key split, inside the same small channels:**
+  - **Weirdvale** (median 40K): whole-world conditions got **2.0-3.2M** (gold/silver hands, a town awake one day a
+    century). Its personal limits got **40-104K**, i.e. 1-2.6x its median: "Only 10 Hugs In Your Whole Life", "ONE Magic
+    Word", "Memories Live In Your Hair", "Every Tear Falls Into A Bottle". In mid-November it was at 1.9-2.9K per Short,
+    like us.
+  - **Mob Rules** (median 42K): it went from 37-second family memes (13-91K) to 2:30 "IN THIS TOWN" whole-town spectacles
+    (giant, melting rain, wings) and got **1.5-2.8M**. Its one personal-cost premise ("One Minute Costs You SIXTY Years")
+    got 559K.
+  - **Markot** (median 32K): object-society stories got 1.75M and 3.9M. Its "Everyone has a power / health bar / thread"
+    stories got 18-30K.
 
-Other numbers (5M+ band, ≥60 s, n=50 unless stated):
-- **Length:** median **2:22**; 38 of 50 are 2:00 or longer, 12 run 2:40-3:00. Under-60 s hits exist but are memes/sad clips.
-- **Title shape:** only **6 of the top 20** (and 20 of 50) start "In this town / world / my town". In the 1-5M band it
-  is the opposite (45 of 72). The biggest titles are **2-5 words naming ONE thing + one emoji** ("The Knocker Copies
-  Your Voice ❄️", "Full Moon 🌕", "7 Legs 🕷️"). 40 of 50 carry an emoji; 25 of 50 put #roblox in the title.
-- **Channel level (last 15 uploads each):** short-title channels Gneef (median **3.4M** per upload, ~4 uploads/day) and
-  Baseplate (median **2.9M**, ~3/day) vs prefix-title channels Ryex (1.6M, every 1-3 days) and Kip Stories (651K,
-  ~2/day). Inside PurpleHat: its three 2:20-2:35 short-title stories got 0.4M (1 day old), 2.3M and 5.5M; its twelve
-  other uploads (sentence titles, "Part 2/3/4", 0:44-2:11) got 44K-109K each.
-- **Engagement:** median **17.7 likes and 0.08 comments per 1,000 views**.
-- **Descriptions:** Gneef/Baseplate use one line "#shorts #roblox #entertainment #viral #relatable"; Ryex/Kip open with
-  the rule as a sentence ("In this Roblox short story, ..." / "In this town, ...").
-- **Narrator:** Kip Stories ("Kip") and Ryex ("Leo") reuse one named kid narrator in every video.
-- **Warning signs:** template-volume channels collapsed. Gelo Stories (~7/day, every title "...!!!") is now at a
-  median of 8K; CareTik (~2/day, 1:30 "I did X... now Y") at 28K, after 4M hits in October.
-- Caveat: search sampling favours "in this town" titles at lower view counts, so the title split is a strong signal,
-  not proof. The channel-level and PurpleHat-internal comparisons point the same way.
+## Format scoreboard (vs the old template)
+| format | Shorts | median views | best | avg view % (median) | change since 12-06 run |
+|---|---|---|---|---|---|
+| A giant spectacle + game | 0 | – | – | – | not started |
+| B crush / social rule | 0 | – | – | – | not started |
+| C I'm the monster | 0 | – | – | – | not started |
+| D perfect town, dark cost | 0 | – | – | – | not started |
+| old template, all 35 | 35 | **1,306** | 3,413 (Mannequins) | 60% | – |
+| old template, since last run (12-07 to 12-12) | 11 | **1,219** | 2,166 (I'm Home) | 52% | ↓ from 1,416 (12-05/06, n=4) |
+- Nothing lifted us off the floor this week. The short-title fix (12-07 onwards: "Snooze = 9 Minutes", "Only 20 Blinks",
+  "1 Spit After Dark"...) ran at a median of **1,219** vs 1,266 for the prefix titles of 11-29 to 12-04. The title shape
+  didn't matter. **Every one of the 11 was a personal everyday-action limit or ban.**
+- **Retention (yt-retention, from avg view % / duration; no curve export available):**
+  - The 2:25-2:48 Shorts held a median **56%** (46-65%). The ~1:53 ones held 60%.
+  - Lowest: Snooze 45.8%, Yawning 46.2%, Spit 49.5%, Midnight Snack 50.7%, Count to 11 52.4%. Best: the 11:40 Bus 81.5%,
+    Reflections 69%, Asleep at 9 65%, 3 Laughs 64.6%.
+  - The longer Shorts did not get more views (median 1,235 at ≥140 s vs 1,318 under 140 s), so length isn't the lever
+    either way.
+  - The biggest leak is likely the first seconds. We can't see the hook leak without Studio's retention export or
+    "viewed vs swiped away", so the pacing rule is: frame 0 shows the whole-world condition, big and lit, and the first line
+    states it with "you" before second 3.
+
+## What viewers are saying (yt-comment, last ~10 Shorts, read-only)
+- **Almost nobody talks.** About 1 comment per Short, and it's our own pinned question. Real viewer comments this week: 2.
+  Both were "this is me" reactions ("I literally can't blink when I look at a screen"; a story about knocking on their
+  glass door).
+- **No requests, theories or complaints yet**, so there's nothing to answer. The pinned "would YOU…?" question gets
+  0-2 replies.
+- **Read:** viewers relate to the everyday hook, but nothing makes them argue or theorise. The benchmark's 0.09
+  comments/1k is no higher, so comments aren't the gap either.
 
 ## What the best Shorts do that we don't (most important first)
-1. **Titles name one thing in 2-5 words.** Our last 10 titles are 10/10 the same shape ("In This/My Town, ..."),
-   which is the shape of the 1-5M band, not the 5M+ band, and a template-repetition risk at two a day.
-2. **The rule goes in the description's first sentence** (Ryex/Kip), so search and the feed both see it. Our
-   descriptions don't lead with the rule.
-3. **Recurring named narrator** (Kip, Leo). We change narrators every Short.
-4. **Volume: 2-4 uploads a day** on the biggest channels, but only with real variety (Gelo/CareTik show volume plus a
-   template sinks a channel). Not for us yet.
+1. **The premise is a WHOLE-TOWN / WHOLE-WORLD condition you can see in one image.** A giant over the roofs, rain that
+   melts people, a town asleep for a century, babies sorted gold/silver at birth, everyone is a crayon. Ours since 12-05
+   are household limits on one kid's everyday action (claps, blinks, photos, snooze, spit). Weirdvale/Mob Rules show the
+   gap is ~20-60x **inside the same channel**.
+2. **The title states the world condition as one punchy sentence** ("They Pull The Ladder UP When The Giant Comes!",
+   "Our Town Only Wakes Up For One Day Every 100 Years"), or names one creature/character in 1-2 words + emoji (Gneef,
+   UncleRoblox "Red Man"). Ours named one small object ("1 Spit After Dark"). FORMAT ROTATION's sentence titles already
+   point the right way.
+3. **Social sorting and fairness**: who gets what, who's a deer and who's a hunter, gold vs silver, boys vs girls, a
+   blunt pencil vs a sharp one. Viewers pick a side. We haven't done one.
+4. **Recurring creator identity.** Gneef, Crust and UncleRoblox use one title shape every day, but the PREMISE changes
+   scale and engine every time. Our premises were the same engine 11 times in a row.
 
-## This week's ONE fix: short "thing" titles (from 2026-12-06 PM)
-**Title = 2-5 words naming the ONE thing at the centre of the story + one emoji + " #roblox #shorts".**
-Drop the "In This Town," / "In My Town," prefix from the TITLE. Keep the rule in the first spoken line ("In this
-town, you ...") and make it the description's first sentence.
-- The "thing" is the everyday action, the object, or the creature, said the way a kid would say it: "The Last Yawn
-  🥱", "Twelve Candles 🎂", "9 Minutes ⏰", "The Back Seat 🚗", "Eleven 🔢". A number when the story has one (title.py:
-  "3 Hiccups"-style titles score 100 vs 80 for our current titles, which also get cut on mobile).
-- At most one CAPS word (optional now). No "Never" in the title. Under 35 characters before " #roblox #shorts".
-- Description: line 1 = the rule as one sentence with "you" ("In this town, if you hit snooze, you lose nine
-  minutes. Forever."); line 2 = "#roblox #robloxstory #robloxanimation #horrorstory #shorts".
-- Measure: next Sunday, compare views at 48 h for the short-title Shorts vs the 12 prefix-title Shorts of 11-29 to
-  12-04 (median 1,264 public views) and the two rule-title Shorts of 12-05/06.
+## This run's ONE fix: the SCALE TEST (from 2026-12-13 AM)
+Before writing a Short, its premise must pass all three:
+1. **Frame 0 shows the condition affecting everyone**: the whole town, school or world (a giant over the roofs, the sky,
+   every house, every kid in the hall), not one kid in a bedroom.
+2. **It is NOT a personal everyday-action limit or ban** ("you only get N claps/blinks/laughs/photos", "you never
+   say/spit/snooze/open X"). That engine is retired: 0 of 11 broke 2.2K, and the same engine sits at 1-3x on the channels
+   where world-scale premises hit 37-80x.
+3. **A stranger could draw it from the title alone** (Mob Rules / Weirdvale test).
 
-## Also changed today by Harshit (after the research run, 2026-12-06)
-- **Brighter toy look** from the next Short: the engine grade is ~12% brighter and ~10% more saturated, people are glossy
-  plastic, and there are two new daylight sets (`suburbDay`, `schoolYard`). Tell at least half of each Short in daylight;
-  night arrives with the turn. See STYLE.md section 0.
-- **More humour:** about half the Shorts are funny-creepy (joke-filled first half, creepy turn), half horror with 2-3
-  jokes up front; the two Shorts of a day are one of each. Same voice (am_michael). See PLAYBOOK "Channel direction".
-  In the shortlist below, play 1 (9 Minutes), 4 (Eleven), 5 (The Fridge Light) and 10 (The Drain) as funny-creepy too,
-  so the 14 split 7 / 7.
-- Measuring: titles, look and humour all change at once, so next Sunday reads them together (48 h views vs the
-  11-29 to 12-04 median of 1,264, plus like/comment rates). Don't credit or blame one of them alone.
+It works inside FORMAT ROTATION, not against it: A = the spectacle is the world condition; B = a school-wide social rule
+everyone lives under; C = the monster the WHOLE town fears; D = the whole town's perfection. Title = the condition as one
+sentence + 1-2 CAPS words + ellipsis/"!" (≤60 chars before " #roblox #shorts"). Cover = 2-3 words that DON'T repeat the
+title. **Measure:** next runs compare the format Shorts' 48-h views vs the 1,219 median of 12-07 to 12-12.
 
 ## Queued next fix
-- **One recurring narrator** (a named Block Town kid who opens "My name is ___" after the rule line), like Kip and
-  Ryex. Try it only after the title fix has a week of data.
-- **A shareable last line** (shares are still 0-2 per Short).
+- **Format E, OBJECT SOCIETY** ("everyone is a crayon/pencil/ornament and there's a pecking order"): Markot 123x/55x,
+  GreenShirt "PENCILS VS ERASERS" 1.6M, last run's "The White Crayon" 19.5M. Add it only after A-D have 4 Shorts each,
+  and only with our own object (never crayons/pencils/erasers).
+- **Ask Harshit for Studio "viewed vs swiped away"** on 2-3 Shorts, so yt-retention can measure the hook leak.
 
-## Keep doing (the benchmark backs these)
-1. **2:10-2:50 length with a full arc.** The 5M+ median is 2:22 and 38/50 run 2:00+. Ours (2:27, 2:39) are on target.
-2. **Everyday-action rules made deadly, limited or banned** ("Never Be Caught Awake", "10 No's A Year", "SMART is
-   banned", "NEVER go outside" = 13-36M). Our first two (yawning, candles) had the best like rate we've had (30/1k).
-3. **Roblox tags.** 25/50 of the 5M+ titles carry #roblox, and every big channel tags roblox/robloxstory in tags or
-   description. Keep " #roblox #shorts" in the title and the roblox tags.
+## Keep doing (data-backed)
+1. **2:00-2:50 with a full arc.** The 5M+ median is 2:48. Ours at 2:25-2:48 hold 56% and earn more watch minutes (AVD 85
+   s vs 68 s) at the same view count. Don't cut below 2:00, but keep every second earning (new-info rule).
+2. **Likeability is already there**: our likes/1k (21.4, best 37 on Blinks, 31 on Candles) matches the benchmark's 23.5.
+   The story craft holds up; the gap is the premise's scale and the feed test.
+3. **Roblox tags and #roblox in titles** (most of the top 20 carry #roblox / #robloxstory), plus two a day: the
+   fresh-upload bias rewards it, and Mob Rules/Weirdvale post 1-2 a day.
 
 ## Our numbers vs the benchmark
-- **Views per Short (public):** 11-25 to 11-28: median 1,610 (7). 11-29 to 12-04: median 1,264, mean 1,520 (12).
-  Best: Mannequins (3,320), Footprints (2,476). Every Short still stalls at ~1-3K, so nothing has broken out.
-- **Benchmark-style Shorts (12-05 PM Yawning, 12-06 AM Candles):** 1,416 views at ~1 day and 1,523 at ~12 hours.
-  Candles is already ahead of 9 of the last 12 Shorts' lifetime totals. Too early to call (n=2, < 2 days old, and
-  premise, length, roblox tags and "you" hooks all changed at once), but the start is the fastest we've seen.
-- **Engagement vs benchmark:** ours 23-30 likes and 1.1-1.4 comments per 1,000 views vs the 5M+ median of 17.7 and
-  0.08. People who see our Shorts like them **more** than the benchmark's viewers. So the gap is **distribution**
-  (packaging/title, premise, first 2 seconds), not the story. Retention (analytics to 11-30): average view 61-75 s
-  on ~1:53 Shorts (53-65%), with the 11:40 Bus at 81%.
-- **Subscribers:** 106 (31 a week ago). Channel views 33,329 (about 13,600 a week ago), so roughly 2,800/day.
-- **Compilation:** none went out. The channel has 28 uploads (27 logged Shorts plus an old unrelated video) and no
-  `COMP` row in `_published.md`, so the 12-05 Saturday compilation didn't publish (or wasn't logged).
-- **Facebook:** Page Post Insights returned "insights not available" for the 12-05 PM video, so we have no Facebook
-  views or reach this week.
+- Views per Short: median **1,306** (35 Shorts, best 3,413) vs ~2-3M for the window's top 20. That's a ~2,000x gap; the
+  benchmark's small channels closed it in one upload.
+- Likes/1k: **21.4** vs 23.5. Real viewer comments/1k: ~0.3 (excluding our pinned question) vs 0.09. **Distribution, not
+  story.**
+- Subscribers **155** (106 on 12-06: +49 in 6 days). Channel views **50,303** (33,329 on 12-06: ~2,830/day, flat on last week).
+- **Compilation:** still no `COMP` row in `_published.md`. Weirdvale's two compilations got 268 and 2,131 views, so a comp
+  won't move a small channel much; it's cheap long-form hours at best.
+- **Facebook:** Page Post Insights returned `insightsAvailable: false` for the 12-06 AM video again. We have no Facebook data.
 
-## Monetisation tracker (YPP: 1,000 subs + 10M Shorts views in 90 days, or 4,000 watch hours in 12 months)
-| | Now | Threshold | % |
+## Monetisation tracker
+| | Now | YPP bar today | % | bar for new applicants from 1 Feb 2027 | % |
+|---|---|---|---|---|---|
+| Subscribers | 155 | 1,000 | 15.5% | 1,000 | 15.5% |
+| Shorts views, 90 days | ~50,300 | 10,000,000 | 0.5% | 20,000,000 | 0.25% |
+| Long-form watch hours, 12 mo | ~0 | 4,000 | 0% | 8,000 | 0% |
+- **Pace:** ~2,830 views/day ≈ 255K per 90 days (2.5% of today's bar), and +8 subs/day → 1,000 subs around **late March
+  2027**. That's after 1 Feb, when the bar doubles to 20M.
+- **Straight talk:** at 1.2K per Short we would need ~16,000 Shorts in 90 days. The only realistic path is breakouts: one
+  Mob-Rules-style hit (2-3M) is 10-15% of the bar. A, B, C and D all need to be tested quickly under the scale test.
+
+## Search phrases and hashtags (yt-seo)
+- Queries real viewers type (the outliers' titles and descriptions): `in this town`, `in this world`, `roblox story`,
+  `roblox horror story`, `roblox story animation`, `roblox in this town`, `scary roblox story`, `roblox christmas story`,
+  `animated horror story`, `the hob roblox` (only if the story really is hide-and-search co-op horror; never imply it's
+  the game).
+- **Query test:** the title or description line 1 must contain "in this town" or "in this world", or "roblox story".
+  Description line 1 = the world condition as a sentence ("In this town, a giant hand comes down at noon and challenges
+  you to rock, paper, scissors."); line 2 = hashtags.
+- Hashtags the benchmark uses: `#roblox #robloxstory #inthistown #inthisworld #robloxanimation #rblx #shorts`
+  (TeamDeam/Kip/KitBen/goopie add `#usa`, `#robloxinthistown`, `#robloxjumpscare`). Ours: title " #roblox #shorts";
+  description line 2 "#roblox #robloxstory #inthistown #robloxanimation #shorts"; ~10 tags: roblox story, in this town,
+  in this world, roblox horror story, roblox story animation, animated story, + 2-3 subject words.
+
+## Do-not-reuse premises (benchmark; never use these or close variants)
+Everything on the 12-06 list still applies (awake at night, voice-copying knocker, living alphabet, lunch lady, red string,
+report card = house, white crayon, evil Santa, SMART banned, Halloween checks, sun vs moon, wings, never go outside, 7 legs,
+full moon, 10 no's, etc.), plus this window's:
+- **Giants, creatures and disasters:** a giant that only moves in the dark; a giant that taps on your window for a game;
+  pull the ladder up when the giant comes; a horn so the dragon burns us; ring the bell or the wolves come in; one drop
+  of rain melts you; nobody with wings comes back; one minute costs sixty years.
+- **Boys, girls and status:** boys get the day, girls get the night; the first girl you talk to is your girlfriend
+  forever; girls can only date up; all girls are tomboys; straight A's and a shrinking house.
+- **Monsters and creature names:** the monster in the well a girl wished dead; Red Man; Copy Cat; Simon Says; Toilet
+  Monster; the ice-cream truck (never listen to it); the tooth fairy; the babysitter.
+- **Perfect towns and world conditions:** nobody ever gets sick; a town awake one day per century; gold/silver hands at
+  birth; deer or hunter; everyone is a crayon / blunt pencil; pencils vs erasers; only 10 hugs; a tear bottle; memories in
+  your hair; the last thing you say carved on your door; one magic word; a breathing style; eye colour decides power;
+  max level zero.
+- **Crust's sayings made literal:** a funny face sticks; crusts curl your hair; swimming after eating; watermelon seeds;
+  "I'll turn this car around"; dog years; carrots and the dark.
+- **goopie's meta and spectacle:** the narrator quitting the video; a giant shoe, ball pit or mountain of keys; everyone
+  sees your search history / everything has a comment section.
+- **Everything else:** Gneef's Sorry, Old Souls, Spinning, Stitched Together, Tangled, the Girl in the Tower, the
+  Beanstalk; Kip's never pick up what you find, pick the wrong cup, nobody goes over the wall.
+
+## Premise shortlist (16, ranked; all original; all pass the SCALE TEST)
+Hook = hookscore verdict (ADDRESS/STAKES); title = title.py score. Names are suggestions: check the last 14 rows of
+`_published.md`. ≤1 stale beat each.
+1. **[D] Christmas Every Day.** Open: "In this town, it's Christmas every single day, and you never ask what it costs you."
+   (51; 66/48). Title "In This Town, It's CHRISTMAS Every Single Day..." (84). Cover IT NEVER ENDS. Narrator: a girl, 12,
+   who has never seen a calendar change. At stake: the whole town's memories. Twist: every morning's presents are wrapped
+   from something a grown-up forgot; Mom no longer knows her own birthday. Ending: she finds a present with her own name
+   in her handwriting, from next year, and doesn't open it. Set: snowy square + giant tree. **Ride: Christmas.**
+2. **[B] 1% Battery.** Open: "At my school, your phone battery shows how much your crush thinks about you. Hit zero, and
+   you lose them." (55; 100/48). Title "My Battery Shows If My Crush Likes Me... 1%" (98). Cover CHARGE IT. Narrator: a boy,
+   15. At stake: the school's whole social map (every phone's % visible in the hall). Twist: his battery's been at 100% all
+   year and he finally learns who keeps it charged: his best friend, not the crush. Ending: bittersweet; the crush's
+   phone hits 0% for someone else. Funny first half (kids carrying power banks to look loved).
+3. **[A] Rock, Paper, GIANT.** Open: "At noon, a hand bigger than your school comes down and dares you to rock, paper,
+   scissors. Lose, and it takes your house." (45; 86/48). Title "A GIANT Hand Dares You to Rock, Paper, Scissors..." (84).
+   Cover IT NEVER LOSES. Narrator: an 11-year-old who loses every game. At stake: the narrator's own house on the
+   town's lottery day. Rounds = throws (best of three in front of the whole town). Clever win: the sun is behind the hand,
+   so its shadow shows its throw a second early. Ending: next noon it comes down wearing a glove. Funny-creepy.
+4. **[C] The 3 A.M. Customer.** Open: "I'm the customer who orders at 3 a.m., and you never, ever look at my face. The new
+   kid just did." (44; 46/62). Title "I'm the 3 A.M. Customer, and the New Kid LOOKED..." (100). Cover DON'T LOOK UP.
+   Narrator: the thing every night worker in town is warned about. At stake: the new kid. Twist: I was the night worker
+   9 years ago; whoever looks takes my place, and I've waited 9 years for someone to look. Ending: I walk out into the
+   morning... and hear the 3 a.m. bell behind me, in the kid's voice. **Rides the night-shift anomaly trend.**
+5. **[B] Secret Santa Truth.** Open: "At my school, your Secret Santa gift turns into what they really think of you, and you
+   never get to swap it." (48; 100/48). Title "Secret Santa Gifts Turn Into What They REALLY Think..." (70; the tool reads
+   "Secret" as vague, but here it's a name and a search term). Cover IT'S A ROCK. Narrator: a girl, 16. At stake: the
+   whole class's friendships in one afternoon. Twist: her gift from the crush turns into a flat skipping stone, from the
+   lake day only the two of them remember. Ending: sweet-creepy; the most popular girl's gift turns into nothing at all.
+   **Ride: last school day before break (~Dec 18).**
+6. **[D] Nothing Stays Lost.** Open: "In this town, nothing you lose stays lost. It's back on your doorstep by morning.
+   Even people." (50; 96/74). Title "In This Town, Nothing Stays LOST... Not Even People" (84). Cover WHO CAME BACK?.
+   Narrator: a boy who wants to lose his old life. At stake: a neighbour family. Clues: a dog that came back with the wrong
+   bark. Twist: the lost come back, but whoever returns them keeps the original. Ending: he sees his own lost jacket on
+   someone across the street.
+7. **[A] Freeze Tag on the Longest Night.** Open: "On the longest night, the snow giant plays freeze tag with your whole
+   town, and if you move, you lose." (45; 86/48). Title "The Snow Giant Plays FREEZE TAG on Dec 21..." (100). Cover
+   DON'T MOVE. Narrator: a fidgety girl. At stake: the whole town outdoors as snowmen. Rounds = tags. Twist: every snowman
+   on every lawn is last year's loser. Ending: she wins; it rolls a snowman with her face "for next year". **Post 12-20/21
+   (solstice).**
+8. **[C] Snow Globe.** Open: "I live inside the snow globe on your shelf, and every time you shake it, I lose a whole
+   year." (43; 66/48). Title "I Live in Your Snow Globe, and You Just SHOOK It..." (84). Cover STOP SHAKING. Narrator: the
+   figure in the globe. At stake: a lonely kid who shakes it to make wishes. Twist: I was the last kid who wished on it.
+   Ending: she shakes it to wish for a friend, and I see the glass start to open. **Ride: Christmas.**
+9. **[A] Advent Calendar.** Open: "Every December, a giant advent calendar opens one door a night, and you have to play
+   whatever comes out, or lose." (41; 46/48). Title "The GIANT Advent Calendar Opens 1 Door a Night..." (100). Cover
+   WHO'S INSIDE?. Narrator: a boy, 13. At stake: the town square. Rounds = doors 21, 22, 23, 24, each a different game.
+   Twist: door 25 is empty because the calendar expects someone to climb in. Ending: his name is on door 25. **Post 12-19 to 12-23.**
+10. **[B] Compliment Money.** Open: "At my school, you pay for lunch with compliments, and I'm broke. Lose your last one and
+    you never eat." (54; 100/100). Title "At My School, You Pay With COMPLIMENTS... I'm Broke" (84). Cover SAY SOMETHING.
+    Narrator: a sarcastic 15-year-old. At stake: the cafeteria's pecking order. Twist: the richest girl has never received
+    one back; every compliment she owns was bought. Ending: he gives her a real one and the whole register stops.
+    Funny first half.
+11. **[C] Under the Ice Rink.** Open: "I'm the thing under your ice rink, and if you fall face-down, I never forget your
+    face." (47; 100/48). Title "I'm the Thing Under the Ice Rink, and You Just FELL..." (84). Cover I SAW YOU. Narrator:
+    the thing the town's skaters fear. At stake: a girl who skates alone at night. Twist: I keep the ice frozen from below;
+    if I leave, the whole town falls through. Ending: she drills a hole to say thank you, and warm air pours in.
+12. **[D] Nobody Has a Bad Day.** Open: "In this town, nobody ever has a bad day, because the sweeper takes yours. Keep one, and you lose everything." (40; 46/48). Title "In This Town, Nobody Has a BAD Day... Here's Where They Go" (84). Cover THE LAKE. Narrator: the
+    one grumpy kid. At stake: the whole town (the lake turning black). Twist: everyone's swept-up anger is growing into
+    something in the lake. Ending: she keeps her bad day in a jar, and the lake goes quiet, waiting for hers.
+13. **[A] Marco Polo Pool.** Open: "In this town, something under the pool plays Marco Polo, and if you stop answering, you
+    lose." (47; 66/74). Title "Something BIG Plays Marco Polo in Our Pool..." (84). Cover DON'T ANSWER. Narrator: the
+    town's worst swimmer. At stake: the whole town at the summer-camp pool, the size of a lake. Rounds = calls. Win: the
+    whole town shouts "Polo!" at once and it can't choose. Ending: tonight "Marco..." comes from the bathtub drain.
+    **Rides the "don't splash" Poolrooms trend.**
+14. **[C] The Attic.** Open: "I live in the attic of the house you just bought, and you're sleeping in the wrong room.
+    Never sleep there." (42; 66/48). Title "I Live in Your New Attic, and You Picked the WRONG Room" (84). Cover NOT THAT BED.
+    Narrator: the thing the whole street warns new families about. At stake: a new family's kid. Twist: I've been guarding
+    the house from what lives in the basement. Ending: they move the kid's bed downstairs.
+15. **[D] Frozen Sky.** Open: "In this town, the whole sky is a frozen lake, and you never look up when it cracks." (40;
+    46/48). Title "In This Town, the Sky Is a Frozen LAKE... and It's Cracking" (84). Cover DON'T LOOK UP. Narrator: a
+    stargazer kid. At stake: everyone. Perfect: skating on the sky every winter. Twist: someone on the other side is
+    skating too, and looking down. Ending: the town decides to keep the crack a secret.
+16. **[B] Vending Machine Notes.** Open: "At my school, love notes go through the vending machine, and it edits them before
+    your crush ever sees." (46; 46/48). Title "The Vending Machine EDITS Our Love Notes..." (84). Cover THAT'S NOT MINE.
+    Narrator: a shy boy, 15. At stake: every couple in school. Twist: the machine has a crush on him. Ending: his crush's
+    reply comes out of the slot, with the machine's own note taped on. Funny.
+
+## Next 2-3 days plan (yt-plan; a strong suggestion, not a rule)
+12-12 PM is the first rotation Short (format unknown at run time). Rotate by the PLAYBOOK rule; if 12-12 PM used the
+format planned below, swap that slot with the next one.
+| slot | format | premise (shortlist #) | why now |
 |---|---|---|---|
-| Subscribers | 106 | 1,000 | 10.6% |
-| Shorts views, last 90 days | ~33,300 (whole channel; ~all Shorts) | 10,000,000 | 0.33% |
-| Long-form watch hours, 12 months | ~0 (no compilation published yet) | 4,000 | 0% |
-- **Projection at this week's pace** (~2,800 views/day, +75 subs/week): ~250K Shorts views per 90 days (2.5% of the
-  bar), and 1,000 subscribers in about 12 weeks (late Feb 2027). That is after **1 Feb 2027**, when new applicants need
-  **20M Shorts views or 8,000 hours**. Straight talk: we won't reach the views bar by grinding at 1-3K per Short. It
-  takes Shorts that break out: one 5M Short is half of today's bar, and the benchmark channels get 1-15M per upload.
-  That's why the fix is distribution (title/packaging), not more of the same.
-
-## Search phrases and hashtags
-- Phrases (use 3-5 in the description and as tags): `in this town`, `roblox story`, `roblox horror story`,
-  `roblox animation`, `scary roblox story`, `animated horror story`, `in this world`, `creepy story`, `storytime`.
-- Hashtags the benchmark uses: `#roblox #robloxstory #robloxanimation #rblx #stories #shorts` (Ryex/PurpleHat/Spok),
-  `#shorts #roblox #entertainment #viral #relatable` (Gneef/Baseplate), `#horrorstory #scarystories #inthistown`
-  (Kip). Ours: title " #roblox #shorts"; description line 2 "#roblox #robloxstory #robloxanimation #horrorstory
-  #shorts"; tags: roblox story, roblox horror story, roblox animation, in this town story, animated horror story,
-  plus the story's own subject.
-
-## Do-not-reuse rules (the benchmark's premises; never use these rules or close variants)
-Being awake at night; a creature that copies your voice / knocks; a living alphabet; a suspicious lunch lady; the red
-string; report card = house size; a white crayon / everyone is crayons; evil Santa; "if I lose my town falls"; a voice
-in your head; SMART banned; Halloween costume checks; sun vs moon; wings; never go outside / aliens outside; 7 legs;
-goal/favourite player; full moon; Mr. Tick; the clown; 10 no's a year; lying makes you shorter; never say a name three
-times; at 18 the keepers take you; talking to animals; sneezing teleports you; your shadow works nights; the hiccups;
-"sorry"; 5-second rule; heads or tails; tucked in; a glass twin; juicy cactus; trees pick you; keep the swing moving;
-free samples; keep sliding / keep skiing; never tell it your name; whisper a name to the monster; never let it see you
-cry; never say "I hate you"; never shake his hand; never wear red; never pick up what you find; it crushes anyone who
-stops running; every mirror boarded up; give it something it doesn't have; dead silent; somebody dies when I sleep;
-wave back; Simon says; let monsters know you can see them; 1,000,000 steps / 999 steps / every step costs; nobody steps
-on the ground / touching the ground forbidden / floor is lava; eating / pooping / farting / tickling / haircuts
-illegal; standing up deadly; nobody uses their hands; walking alone / nobody walks alone; nobody turns around; frowning;
-10 breaths / breathing dangerous; bed by 8 PM; secrets turn to mice; stay mad grow spikes; lonelier = quieter; turning
-18 cracked; laugh and you float; stop chewing and you fly; saying no grows your neck; break a promise = puppet; get hurt
-= die; nobody can jump / tell their age / touch water / move; midnight bus; door after midnight; answer your name after
-midnight; everyone lives on a boat/ship/spaceship/whale/turtle/capybara/one block/in a maze; IQ is money; every friend
-makes you taller; everyone has a dragon / a monster; whistling; parents at midnight; sleeping shows your crush.
-
-## Premise shortlist (14, ranked; titles follow this week's fix; 11 horror, 3 darkly funny/emotional)
-All original. Names are suggestions; check the last 14 rows of `_published.md` before using one.
-1. **9 Minutes ⏰** (uncanny horror). Open: "In this town, if you hit snooze, you lose nine minutes. Forever." Narrator
-   Juno, who can't wake up, + Dad, a night baker who snoozes five times. Everyone's alarm is a church bell; grown-ups
-   look older every week. Counted in snoozes (1, 3, 5, Dad's 40th). **Twist:** the minutes don't vanish; the clock
-   tower keeps them, and something up there is building a whole day out of them so it can walk around in it.
-   **Open:** Juno's alarm rings at 3:00 a.m. Nobody set it. Set: bedroom at dawn, clock tower at night. Creature: a
-   tall shape behind the clock face, only its hands moving.
-2. **The Back Seat 🚗** (creature horror). Open: "In this town, you never sit in the back seat." Narrator Teo, who
-   gets carsick, + big sister Nell, 17, just got her licence. Every car has the back seats taken out; buses are
-   standing-room only. Counted in red lights (1, 4, 7). **Twist:** the rule isn't to keep you out of the back; it's to
-   keep the back seat empty so you'd notice when it isn't. **Open:** Nell's car has had its back seat put back in, and
-   the belt is buckled. Set: suburb road at night, car interior. Creature: a shape in the rear-view mirror only.
-3. **My Own Number 📞** (uncanny/doppelganger). Open: "In this town, you never answer when your own number calls
-   you." Narrator Ravi, who answers everything on the first ring, + Grandma Ama, who keeps a landline. Counted in
-   missed calls (1, 6, 12). **Twist:** the calls come from tomorrow's you, warning you, and the town banned answering
-   because the warnings were always right. **Open:** Ravi's phone lights up with his number, and Grandma's landline
-   rings at the same time. Set: kitchen at night, school hallway. Keep apart from Kip's "alert" premise.
-4. **Eleven 🔢** (hide-and-seek horror). Open: "In this town, you never count past ten out loud." Narrator Wren, who
-   counts everything, + best friend Omar. Hide-and-seek stops at ten; school maths is whispered. Wren counts to
-   eleven by accident. **Twist:** eleven isn't a number here, it's a name, and saying it is how you invite it to play.
-   **Open:** "Ready or not..." comes from inside Omar's wardrobe, in Wren's voice. Set: park at dusk, bedroom.
-   Creature: long fingers around a door.
-5. **The Fridge Light 🧊** (creature horror). Open: "In this town, you never open the fridge after midnight." Narrator
-   Bea, a midnight snacker, + little brother Hugo. Fridges have padlocks with timers; the shop sells "night
-   sandwiches" to keep under your pillow. Counted in nights / items gone from the fridge. **Twist:** the cold light
-   isn't for food; something lives in the light and can only come out while the door is open. **Open:** the fridge
-   hums, the light is on, and the door is closed. Set: kitchen at night (new set). Creature: frosted silhouette
-   behind the shelves.
-6. **I'm Home 🏠** (uncanny). Open: "In this town, you never say 'I'm home' out loud." Narrator Sol, loud and
-   cheerful, + Mum, a nurse on nights. People come in silently and text "home". Sol shouts it. **Twist:** "I'm home"
-   isn't a greeting here; it tells whatever is already inside which room is yours. **Open:** that night Sol hears his
-   own voice from the hallway: "I'm home." Set: terraced house, hallway at night. Creature: a figure always one room
-   away.
-7. **20 Blinks 👁️** (creature horror). Open: "In this town, you only get twenty blinks a day." Narrator Tamsin, who
-   blinks when nervous, + cousin Dev. Eye drops in every pocket; staring contests are the national sport. Counted in
-   blinks left (20, 9, 3, 1). **Twist:** blinks aren't limited to save you; every blink is a frame where it can see
-   you, and twenty is how many it needs. **Open:** Tamsin is on 19, and her eyes are starting to sting. Set: school, night bus stop.
-8. **Goodbye 👋** (folk horror). Open: "In this town, you never say goodbye at the front door." Narrator Remy,
-   polite to everyone, + Grandpa Lou, who's moving to a care home. People say goodbye in the garden, the kitchen,
-   anywhere but the door. **Twist:** the thing on the porch collects the last word you say before leaving, and anyone
-   whose last word was "goodbye" can't come back. **Open:** Grandpa waves from the taxi and says nothing, and someone
-   on the porch says it for him. Set: front porch at dusk, rainy street.
-9. **The Humming House 🎶** (uncanny/liminal). Open: "In this town, you never hum inside your own house." Narrator
-   Lottie, who hums all day, + Dad. Houses are silent; people hum only in the park. Counted in notes the house hums
-   back (1, 3, a whole song). **Twist:** the house isn't copying the tune, it's learning your voice so it can call you
-   from rooms you don't have. **Open:** a door Lottie has never seen, upstairs, humming her song. Set: house interior,
-   stairs.
-10. **The Drain 🪥** (folk/creature). Open: "In this town, you never spit in the sink after dark." Narrator Nico,
-    who brushes for exactly two minutes, + big brother Max. Toothbrushing happens before sunset; plugs are always
-    in. Counted in gurgles (1, 5, every drain in the street). **Twist:** it isn't dirty water; whatever is in the pipes
-    has been tasting us one spit at a time to learn who's in which house. **Open:** the plug pops out on its own.
-    Set: bathroom, street drains at night.
-11. **One Photo 📸** (uncanny). Open: "In this town, you can only take one photo of each person. Ever." Narrator Maya,
-    who photographs everything, + little cousin Elsie. Albums have one picture per person; phones blur the second
-    try. **Twist:** a second photo keeps the real person inside it, and the one walking out of the frame is the copy.
-    **Open:** Maya's gallery has a new photo of her asleep, taken last night. Set: birthday party, bedroom.
-12. **My Handwriting ✏️** (darkly funny, creepy sting). Open: "In this town, if you leave your homework unfinished,
-    it finishes itself." Narrator, a lazy genius kid, + strict big sister. Perfect grades for everyone; teachers
-    nervous. **Twist:** the pencil doesn't just finish homework; it starts finishing other things, like letters, notes
-    on the fridge, Mum's shopping list. **Button:** this morning's note on the fridge, in his handwriting: "Don't
-    wake him up."
-13. **Wrong Wish ⭐** (darkly funny). Open: "In this town, every wish you make comes true for the person next to you."
-    Birthday parties are seated very carefully; shooting stars cause stampedes. The narrator and her rival end up
-    side by side. **Twist:** wishing for someone to disappear works too, which is why the town has so few people.
-    **Button:** the narrator sits alone on the bench, and something sits down next to her and closes its eyes.
-14. **3 Hugs 🫂** (emotional, bittersweet). Open: "In this town, you only get three hugs a year." Narrator Ivy,
-    who gives them away too fast, + Grandpa. Hug ledgers, hug-free weddings. **Twist:** the limit was invented so
-    the town would save hugs for the people who need them most. **Open:** Ivy spends her last hug on someone she's
-    never met, and they don't let go.
+| 12-13 AM | D | #1 Christmas Every Day | Christmas, whole-town condition |
+| 12-13 PM | B | #2 1% Battery | funny, school-wide social rule; best hook (55) |
+| 12-14 AM | A | #3 Rock, Paper, GIANT | Mob Rules-style spectacle + game |
+| 12-14 PM | C | #4 The 3 A.M. Customer | night-shift anomaly trend |
+| 12-15 AM | B | #10 Compliment Money | B/funny; save #5 Secret Santa for ~12-17/18 |
+| 12-15 PM | D | #6 Nothing Stays Lost | |
+Hold: #5 Secret Santa (12-17/18), #9 Advent Calendar (12-19 to 12-23), #7 Freeze Tag (12-20/21 solstice), #8 Snow Globe
+(12-22 to 12-24). Cost is the same as now (two Shorts a day); if a day goes wrong, drop the PM one, never the format check.
 
 ## Avoid
-- **Template repetition (YouTube inauthentic-content policy, two a day):** no more titles that all start "In
-  This/My Town,"; vary the title's "thing" type (action / object / creature / number). Keep the playbook's limit of two
-  template beats per Short and vary who's at stake, how the escalation is counted, and the ending.
-- Don't copy Gelo/CareTik-style volume: identical "...!!!" / "I did X... now Y" titles at 2-7 a day took those
-  channels from millions to 8-28K.
-- No "Part 2/3/4" titles (PurpleHat's parts got 44-72K while its standalone stories got millions).
-- Don't drop below 2:10 or go back to ~1:55. Don't change length and title in the same week.
-- No reuse of any rule above or any rule in `_published.md`.
+- **The retired engine:** personal everyday-action limits or bans as the premise (claps, blinks, laughs, photos, snooze,
+  spit, goodbye, home), and the old template beats (STALE BEATS in PLAYBOOK).
+- **Template repetition (inauthentic-content policy, plus the Oct 2 originality change):** no two Shorts in a row with the
+  same engine, narrator type or ending; vary title shape inside each format.
+- No "Part 2/3" titles. No Christmas premise that copies the do-not-reuse list (evil Santa; "santa can't come until every
+  kid is asleep").
+- Don't imply our Shorts are Horror Stories [The Hob] or any real Roblox game; Roblox tags are fine, game names are not.
+- Never buy views/subs, sub-for-sub, or reupload anyone's content.

@@ -11,6 +11,13 @@ Harshit: "The reel ideas have become very boring and repetitive. Even I wouldn't
 | 39x | 3.1M | TeamDeam (80K) | The First Girl You Talk To Is Your Girlfriend... FOREVER | crush rule |
 | 30x | 2.7M | KitBen (91K) | I Live in the Well, and a Girl Just Wished I Was Dead | monster POV |
 | 21x | 7.8M | Kip Stories (369K) | In This Town, Nobody Ever Gets Sick | perfect town, dark cost |
+| 123x | 3.9M | Markot (32K) | Don't Be A Crayons | object society (queued format E) |
+| 80x | 3.2M | Weirdvale (40K) | In This World, Our Town Only Wakes Up For One Day Every 100 Years | whole-town condition (D) |
+| 67x | 2.8M | Mob Rules (42K) | IN THIS TOWN, They Pull The Ladder UP When The Giant Comes! | giant spectacle (A) |
+| 58x | 2.4M | Mob Rules (42K) | In This Town, One Drop Of Rain MELTS You! | whole-town threat (A) |
+(rows above 'Markot' added by the 2026-12-12 research run)
+
+**SCALE TEST (research 2026-12-12; applies to every format):** frame 0 shows the condition affecting the WHOLE town/school/world, never one kid's household; the premise is never a personal everyday-action limit or ban; a stranger could draw it from the title. Why: inside the same small channels, whole-world premises hit 37-80x their median (Weirdvale 2.0-3.2M, Mob Rules 1.5-2.8M) while personal limits sat at 1-3x (Weirdvale "Only 10 Hugs" 40K, "ONE Magic Word" 48K); our 11 personal-limit Shorts of 12-07 to 12-12 had a median of 1,219, best 2,166.
 
 **Every Short uses ONE of these four formats.** Pick the one used least in the last 8 log rows, and never the same as either of the previous 2 rows. Write the format letter in the log row.
 - **A. GIANT SPECTACLE + GAME.** Something enormous and visible from frame 1 (a giant, a colossal hand, a moon-sized eye, a walking building) and a rule that turns survival into a GAME or challenge the narrator must win ("if it knocks, you play; lose and it keeps you"). The stakes are the narrator's own life; the win is clever, not a habit callback. Escalation = rounds/turns/scores of the game. Ending: they win this round... and it says "same time tomorrow", or it picks someone else.
@@ -18,7 +25,7 @@ Harshit: "The reel ideas have become very boring and repetitive. Even I wouldn't
 - **C. I'M THE MONSTER.** The narrator IS the thing the town fears (the thing in the well, under the bed, behind the mirror, in the lake, the scarecrow). First person from the monster's side; the viewer learns the town's rule from the other side, and the twist flips who is dangerous. Escalation = how close a human gets to finding out the truth. Ending: chilling or bittersweet, never cuddly.
 - **D. PERFECT TOWN, DARK COST.** A town where something is impossibly perfect (nobody is ever sick, late, sad, poor, lost...) and the narrator discovers what it costs and who pays. Escalation = clues piling up. Ending: the narrator becomes part of the price, or chooses to keep the secret.
 
-**Stale beats (each at most once in any 4 Shorts):** a little sibling or grandparent at stake · an "old Mister/Mrs X tried it once" legend · "night one / night two / night three" counting · the line shape "it was never X, it was Y" · the narrator's small habit saving the day · endings that start "Last night..." · loop lines shaped "So whatever you..., remember:" · a tall thin glowing-eyed creature · the Mayor gag · counting a number down/up as the rule.
+**Stale beats (each at most once in any 4 Shorts):** a little sibling or grandparent at stake · an "old Mister/Mrs X tried it once" legend · "night one / night two / night three" counting · the line shape "it was never X, it was Y" · the narrator's small habit saving the day · endings that start "Last night..." · loop lines shaped "So whatever you..., remember:" · a tall thin glowing-eyed creature · the Mayor gag · counting a number down/up as the rule · **a personal everyday-action limit or ban as the premise ("you only get N claps/blinks/photos", "you never say/spit/snooze"): retired, never (research 2026-12-12, see SCALE TEST).**
 
 **Variety line (log it in the premise column):** format · narrator type · who is at stake · escalation counter · twist type · ending type · loop-line shape. Each new Short differs from each of the previous 3 rows in at least 5 of these 7.
 
@@ -95,13 +102,15 @@ Length: **under 2 minutes, usually 100-115 s** (about 340-400 words at our voice
 **Title formula:** see "What the million-view Shorts do" below (changed 2026-12-06: short "thing" titles, no "In This Town," prefix). Score it with title.py as usual.
 
 ## Openings and variety (Harshit, 2026-11-30, from the weekly research)
-- **Open on a strange fact the viewer can SEE, and put the viewer in it.** First line: `In my town, [ordinary thing] [is strange] + you/your` (under ~9 words, e.g. "In my town, every mannequin wears something you lost."), and the very first shot shows that thing. The cost to YOU comes in the same or the next sentence. Word the fact so it happens TO the viewer ("you"/"your" + what it costs you): on our own channel those openings average ~1,670 views vs ~1,230 for plain facts (audit 2026-12-05). "You never..." bans are allowed up to every other Short.
+- **Open on a strange fact the viewer can SEE, and put the viewer in it.** First line: `In my town, [ordinary thing] [is strange] + you/your` (under ~9 words, e.g. "In my town, every mannequin wears something you lost."), and the very first shot shows that thing. The cost to YOU comes in the same or the next sentence. Word the fact so it happens TO the viewer ("you"/"your" + what it costs you): on our own channel those openings average ~1,670 views vs ~1,230 for plain facts (audit 2026-12-05). Personal "You never..." / "you only get N..." bans are retired (2026-12-12, SCALE TEST in FORMAT ROTATION).
 - **Titles name the opening's ONE thing** (the action, object or creature) in 2-5 words + one emoji, not the whole rule. No "Never" in titles. One CAPS word is optional. The full rule lives in the first spoken line and the description's first sentence.
 - **Template beats, at most two per Short** (never the same two as the previous Short): new kid + little sibling; a legend ("old Mister ___ tried it once"); a Mayor gag; "night one / night two / night three" escalation; the twist line "it was never X, it was Y"; an ending that starts "last night / since then...". Vary who is at stake (friend, parent, grandparent, cousin, neighbour), how the escalation is counted (floors, knocks, houses, hours, items), and the ending type.
 
 ## What the million-view Shorts do (benchmark 2026-12-05; read `_insights.md` for the numbers)
-- The rule is about an EVERYDAY ACTION every viewer does (eating, sleeping, walking, breathing, talking, frowning, grades),
-  made deadly, limited to a number, banned or costly. Not a strange object or place.
+- **Updated 2026-12-12:** the premise is a WHOLE-TOWN / WHOLE-WORLD condition visible in one image (a giant over the roofs,
+  rain that melts you, a town awake one day a century, babies sorted gold/silver, a school-wide social rule). The old
+  "everyday action limited/banned" engine is retired: 11 of ours (12-07 to 12-12) had a median of 1,219 views, and the same
+  engine sits at 1-3x on channels whose world-scale premises hit 37-80x (see `_insights.md`).
 - The title NAMES THE THING in 2-5 words + one emoji + " #roblox #shorts" ("The Last Yawn 🥱", "9 Minutes ⏰"), not
   "In This Town, ___". Benchmark 2026-12-06: only 6 of the top 20 (20 of 50 at 5M+) use the "In this town/world"
   prefix vs 45 of 72 at 1-5M; short-title channels Gneef/Baseplate average 3.4M/2.9M per upload vs 1.6M/651K for
