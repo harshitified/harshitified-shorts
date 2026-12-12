@@ -1,5 +1,31 @@
 # "In This Town" story playbook
 
+## FORMAT ROTATION (Harshit, 2026-12-12; overrides the 9-beat structure and "Channel direction" below wherever they conflict)
+Harshit: "The reel ideas have become very boring and repetitive. Even I wouldn't watch those." He chose "Rotate 4 formats".
+**Why (data, 2026-12-12):** all 35 of our Shorts sit at 1.0-3.4K views (median ~1.25K) whatever the premise, title shape, length or tags; the 12-06 short-title fix changed nothing (median ~1.2K before and after). The last ~14 Shorts were one template: "In this town, you never [action]" + kid narrator + little sibling/grandparent + "old Mister X" legend + night-one/two/three counting + tall glowing-eyed creature + "it was never X, it was Y" + habit saves the day + "last night..." ending + "So whatever you..., remember:" loop. yt-viral (`swipe.py`, recent uploads of 6 channels) shows SMALL channels breaking out far past their own median, and none of them use our template:
+| multiple | views | channel (median) | title (data only, never reuse) | engine |
+|---|---|---|---|---|
+| 190x | 7.2M | OddlyBlox (38K) | In This Town, the GIANT Only Moves in the DARK | giant spectacle |
+| 84x | 6.7M | TeamDeam (80K) | Boys Get the Day, Girls Get the Night... | social/crush rule |
+| 53x | 2.0M | OddlyBlox (38K) | If a GIANT Taps on Your Window, WIN A GAME... or It Keeps You | giant + game |
+| 39x | 3.1M | TeamDeam (80K) | The First Girl You Talk To Is Your Girlfriend... FOREVER | crush rule |
+| 30x | 2.7M | KitBen (91K) | I Live in the Well, and a Girl Just Wished I Was Dead | monster POV |
+| 21x | 7.8M | Kip Stories (369K) | In This Town, Nobody Ever Gets Sick | perfect town, dark cost |
+
+**Every Short uses ONE of these four formats.** Pick the one used least in the last 8 log rows, and never the same as either of the previous 2 rows. Write the format letter in the log row.
+- **A. GIANT SPECTACLE + GAME.** Something enormous and visible from frame 1 (a giant, a colossal hand, a moon-sized eye, a walking building) and a rule that turns survival into a GAME or challenge the narrator must win ("if it knocks, you play; lose and it keeps you"). The stakes are the narrator's own life; the win is clever, not a habit callback. Escalation = rounds/turns/scores of the game. Ending: they win this round... and it says "same time tomorrow", or it picks someone else.
+- **B. CRUSH / SOCIAL RULE.** Teen school life (narrator about 15-17) under a strange social rule: crushes, best friends, popularity, boys vs girls, the school dance, group chats, the first person you talk to... Darkly funny first, then a creepy or bittersweet twist. Strictly innocent: notes, glances, holding hands, a dance; no kissing scenes, nothing sexual. Escalation = social stakes (days to the dance, likes, how many people know). Ending: a twist that reframes who the rule really serves.
+- **C. I'M THE MONSTER.** The narrator IS the thing the town fears (the thing in the well, under the bed, behind the mirror, in the lake, the scarecrow). First person from the monster's side; the viewer learns the town's rule from the other side, and the twist flips who is dangerous. Escalation = how close a human gets to finding out the truth. Ending: chilling or bittersweet, never cuddly.
+- **D. PERFECT TOWN, DARK COST.** A town where something is impossibly perfect (nobody is ever sick, late, sad, poor, lost...) and the narrator discovers what it costs and who pays. Escalation = clues piling up. Ending: the narrator becomes part of the price, or chooses to keep the secret.
+
+**Stale beats (each at most once in any 4 Shorts):** a little sibling or grandparent at stake · an "old Mister/Mrs X tried it once" legend · "night one / night two / night three" counting · the line shape "it was never X, it was Y" · the narrator's small habit saving the day · endings that start "Last night..." · loop lines shaped "So whatever you..., remember:" · a tall thin glowing-eyed creature · the Mayor gag · counting a number down/up as the rule.
+
+**Variety line (log it in the premise column):** format · narrator type · who is at stake · escalation counter · twist type · ending type · loop-line shape. Each new Short differs from each of the previous 3 rows in at least 5 of these 7.
+
+**Titles by format:** A, B, D: the premise as one punchy sentence, an ellipsis and 1-2 CAPS words, under ~60 characters before " #roblox #shorts" ("If the GIANT Knocks, You PLAY... or It Keeps You" shape). C: a first-person confession ("I'm the Thing in the Lake, and You Just Threw a Coin..." shape). Short "thing" titles at most 1 Short in 4.
+**Hook by format:** the first line states the premise in under ~10 words with "you" (A, B, D) or "I" (C), and frame 0 SHOWS the spectacle (the giant, the crush moment, the monster's view, the too-perfect town), big and lit.
+
+
 **Daily task: read this before writing any story.** It sums up the patterns in 14 popular "In this town" Shorts (1M–14M views) that Harshit picked as references. Use the *structure* only. Never reuse their premises, characters, twists or lines; every HarShitified story is original. Format notes for each reference are in `refs.md`.
 
 ## Channel direction: FUNNY-CREEPY + HORROR, OPEN-ENDED (Harshit, 2026-11-26; humour mix raised 2026-12-06)
