@@ -1,10 +1,10 @@
 # _insights.md: growth research (read before every Short)
 
 ## Date and window
-- Written **2026-12-12 (Sat) ~13:00 UTC** by the Mon/Wed/Fri research run (previous run: 2026-12-06). Benchmark window:
+- Written **2026-12-12 (Sat) ~06:30 UTC** by the Mon/Wed/Fri research run (previous run: 2026-12-06). Benchmark window:
   English story Shorts published **2026-12-05 to 12-12**, found with 6 YouTube searches (order viewCount, short), ~120
   candidates with stats, plus the last 15 uploads of 8 channels run through `swipe.py` (110 videos).
-- Our public counts: Data API at ~13:00 UTC 12-12. Our analytics (Get Report) reach ~12-10, so 12-11/12 Shorts are public counts only.
+- Our public counts: Data API at ~06:30 UTC 12-12. Our analytics (Get Report) reach ~12-10, so 12-11/12 Shorts are public counts only.
 - **No FORMAT ROTATION Short has published yet** (the 12-12 PM one wasn't up at run time). Every number below about
   "us" is the old template; the formats are judged from the next run on.
 
