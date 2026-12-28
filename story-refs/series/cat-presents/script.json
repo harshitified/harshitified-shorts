@@ -1,0 +1,221 @@
+{
+ "title": "My Cat Brings Me What I'll Need (Part 1/3)",
+ "voice": "narrator",
+ "speed": 0.78,
+ "lead": 0.15,
+ "gap": 0.15,
+ "outro": 0.3,
+ "music": "audio/bg.mp3",
+ "music_start": "auto",
+ "music_db": -24,
+ "loop": true,
+ "sources": [
+  "Original fiction by HarShitified"
+ ],
+ "lines": [
+  {
+   "text": "In this town, your cat knows what you'll need before you do, and it always pays for it.",
+   "new": "the rule: your cat knows what you'll need",
+   "caps": "In this / *town, | your *cat | knows what | you'll *need | before you / *do, | and it always | *{r}pays for it."
+  },
+  {
+   "text": "Every morning, it leaves the thing on your doormat, and you're going to need it that day.",
+   "new": "a present on the doormat every morning",
+   "caps": "Every *morning, | it leaves | the *thing | on your / *doormat, | and you're going | to *need it | that *day."
+  },
+  {
+   "text": "Mister Quill's cat left him an umbrella on the sunniest day of the year.",
+   "new": "Mister Quill got an umbrella on a sunny day",
+   "caps": "Mister *Quill's | cat left him | an / *umbrella | on the *sunniest | day of | the *year."
+  },
+  {
+   "text": "At lunch, the park sprinklers broke, and he was the only dry man on the bench.",
+   "new": "the sprinklers broke, he stayed dry",
+   "caps": "At *lunch, | the park / *sprinklers | *broke, | and he was | the only / *dry man | on the *bench."
+  },
+  {
+   "text": "Missus Dobbins' cat dragged a whole spare tire up her front steps.",
+   "new": "Missus Dobbins got a spare tire",
+   "caps": "Missus *Dobbins' | cat dragged | a whole / *spare tire | up her | front *steps."
+  },
+  {
+   "text": "That afternoon, she got a flat, two miles from anywhere.",
+   "new": "she got a flat tire",
+   "caps": "That *afternoon, | she got / a *{r}FLAT, | two miles | from *{g}anywhere."
+  },
+  {
+   "text": "Mister Kettle once kicked his cat's present off the porch, because it was a ladder.",
+   "new": "Mister Kettle refused a ladder",
+   "caps": "Mister *Kettle | once *kicked | his cat's | *present off | the porch, | because it | was a / *LADDER."
+  },
+  {
+   "text": "By dinner, his cat was stuck on the roof.",
+   "new": "his cat got stuck on the roof",
+   "caps": "By *dinner, | his cat was | *stuck on | the / *roof."
+  },
+  {
+   "text": "He had to borrow a ladder from the fire station.",
+   "new": "he borrowed the fire station's ladder",
+   "caps": "He had | to *borrow | a ladder | from the / *fire station."
+  },
+  {
+   "text": "So now everybody says thank you, and nobody asks where a cat gets a ladder.",
+   "new": "nobody asks where cats get things",
+   "caps": "So now | everybody says | *thank you, | and *nobody | asks *{p}where | a cat | gets a / *ladder."
+  },
+  {
+   "text": "I asked once, and the pet shop lady went pale and sold me a goldfish.",
+   "new": "the pet shop lady refused to answer",
+   "caps": "I *asked | once, | and the | pet shop / *lady | went *{r}pale | and sold me | a *goldfish."
+  },
+  {
+   "text": "I'm Opal, I'm twelve, and my cat is Noodle.",
+   "new": "narrator Opal and her cat Noodle",
+   "caps": "I'm *Opal, | I'm *twelve, | and my cat | is / *Noodle."
+  },
+  {
+   "text": "He's orange, with four white socks, and he's lazy at everything except one thing.",
+   "new": "Noodle's look and laziness",
+   "caps": "He's *orange, | with four / *white socks, | and he's | *lazy at | everything | except / *one thing."
+  },
+  {
+   "text": "His collar has nine tiny bells, so he jingles like a little marching band.",
+   "new": "nine bells on his collar",
+   "caps": "His *collar | has *nine | tiny / *bells, | so he | *jingles | like a little | marching / *band."
+  },
+  {
+   "text": "And Noodle's presents are the weirdest on our whole street.",
+   "new": "Noodle's presents are the weirdest",
+   "caps": "And *Noodle's | presents | are the / *weirdest | on our | whole *street."
+  },
+  {
+   "text": "A pencil, on the morning of a pop quiz nobody knew about.",
+   "new": "a pencil before a surprise quiz",
+   "caps": "A *pencil, | on the / *morning | of a *pop quiz | nobody / *knew about."
+  },
+  {
+   "text": "A bandage, ten minutes before I fell off my bike.",
+   "new": "a bandage before she fell",
+   "caps": "A *bandage, | ten / *minutes | before I | *fell off | my *bike."
+  },
+  {
+   "text": "Half a tuna sandwich, on the day I forgot my lunch, and he'd already licked it.",
+   "new": "a licked tuna sandwich",
+   "caps": "Half a | *tuna sandwich, | on the day | I *forgot | my *lunch, | and he'd already / *LICKED it."
+  },
+  {
+   "text": "Once he brought Mom's reading glasses, and that's how Mom found out she needed glasses.",
+   "new": "glasses for Mom",
+   "caps": "Once he | brought Mom's | reading / *glasses, | and that's | how Mom | found *out | she *needed | *glasses."
+  },
+  {
+   "text": "Then, about a month ago, his presents started getting bigger.",
+   "new": "the presents start getting bigger",
+   "caps": "Then, about | a *month ago, | his *presents | started getting / *BIGGER."
+  },
+  {
+   "text": "A raincoat the size of my dad, folded perfectly.",
+   "new": "a giant raincoat",
+   "caps": "A *raincoat | the size | of my / *dad, | folded / *perfectly."
+  },
+  {
+   "text": "A sleeping bag he dragged up three steps, at one step per hour.",
+   "new": "a sleeping bag dragged up the steps",
+   "caps": "A *sleeping bag | he *dragged | up three / *steps, | at one step | per / *hour."
+  },
+  {
+   "text": "That night our heater broke, and I was the only warm person in the house.",
+   "new": "the heater broke",
+   "caps": "That *night | our *heater | *{r}broke, | and I was | the only / *warm person | in the *house."
+  },
+  {
+   "text": "Then came a flashlight, and the whole town lost power for two days.",
+   "new": "a flashlight, then a town blackout",
+   "caps": "Then came | a / *flashlight, | and the | whole *town | lost / *{r}POWER | for two / *days."
+  },
+  {
+   "text": "And every time, Noodle came home slower.",
+   "new": "Noodle comes home slower",
+   "caps": "And every | *time, | Noodle came | home / *slower."
+  },
+  {
+   "text": "He'd flop on the doormat and sleep until dinner, and his tail wouldn't even twitch.",
+   "new": "he sleeps all day, tail still",
+   "caps": "He'd *flop | on the | doormat and | *sleep until | *dinner, | and his tail | wouldn't even / *twitch."
+  },
+  {
+   "text": "His collar, the little marching band, barely made a sound anymore.",
+   "new": "the collar has gone quiet",
+   "caps": "His *collar, | the little | marching *band, | barely made | a / *{p}sound | anymore."
+  },
+  {
+   "text": "So one night, while he slept on my feet, I counted the bells.",
+   "new": "she counts the bells",
+   "caps": "So one / *night, | while he | slept on | my *feet, | I *counted | the / *bells."
+  },
+  {
+   "text": "There were still nine, but only one of them still rang.",
+   "new": "only one of nine bells still rings",
+   "caps": "There were | still *nine, | but only / *{r}ONE | of them | still / *rang."
+  },
+  {
+   "text": "Mom said old cats get tired, and Dad said the bells were probably full of fur.",
+   "new": "parents brush it off",
+   "caps": "Mom said | old cats | get *tired, | and *Dad said | the bells were | probably full | of / *fur."
+  },
+  {
+   "text": "Then this morning, I opened the front door, and the doormat was empty.",
+   "new": "the doormat is empty",
+   "caps": "Then this / *morning, | I opened | the front / *door, | and the | doormat was / *{r}EMPTY."
+  },
+  {
+   "text": "For the first time in six years, Noodle hadn't brought me anything.",
+   "new": "first time in six years with no present",
+   "caps": "For the | *first time | in *six years, | Noodle hadn't | brought me / *{p}anything."
+  },
+  {
+   "text": "He was just sitting there, staring at the woods at the end of our street.",
+   "new": "Noodle stares at the woods",
+   "caps": "He was | just *sitting there, | staring at | the / *{g}woods | at the end | of our *street."
+  },
+  {
+   "text": "I looked next door, and Missus Dobbins' cat was doing the same thing.",
+   "new": "the neighbor's cat does it too",
+   "caps": "I looked | next *door, | and Missus | *Dobbins' cat | was doing | the same / *thing."
+  },
+  {
+   "text": "So was Mister Quill's, and so was every cat in town, on every doormat, staring at the woods.",
+   "new": "every cat in town stares at the woods",
+   "caps": "So was | Mister *Quill's, | and so was | *every cat | in *town, | on every | *doormat, | staring at | the / *{g}WOODS."
+  },
+  {
+   "text": "Not one of them had brought a present.",
+   "new": "no cat brought a present",
+   "caps": "Not *one | of them | had *brought | a / *{r}present."
+  },
+  {
+   "text": "Then Noodle looked up at me, and gave the smallest meow I've ever heard, like he was saying sorry.",
+   "new": "Noodle seems to say sorry",
+   "caps": "Then *Noodle | looked up | at me, | and gave | the *smallest | meow I've | ever *heard, | like he was | saying / *{p}SORRY."
+  },
+  {
+   "text": "Tonight, when the whole town is asleep, I think they're all going into those woods.",
+   "new": "the cats will go into the woods tonight",
+   "caps": "*Tonight, | when the | whole town | is *asleep, | I think | they're *all | going into | those / *{g}woods."
+  },
+  {
+   "text": "So tonight, do I follow Noodle into those woods?",
+   "new": "choice A: follow Noodle",
+   "caps": "So *tonight, | do I *follow | Noodle | into those / *{g}woods?"
+  },
+  {
+   "text": "Or do I lock the cat flap and keep him home?",
+   "new": "choice B: lock the cat flap",
+   "caps": "Or do I | *lock the | cat flap | and keep | him / *HOME?"
+  },
+  {
+   "text": "Because the first thing every kid here learns is this:",
+   "caps": "Because the | *first thing | every kid | here *learns | is this:"
+  }
+ ]
+}
